@@ -1,19 +1,3 @@
-"""
-Unified Curling Dataset Generator
-================================
-
-Enterprise-level data integration system that combines ELO ratings with game scenarios
-to create a comprehensive dataset for machine learning and advanced analytics.
-
-Required Schema:
-- End_Number: Which end of the game (1-10)
-- Score_Difference: Point differential (positive = team ahead, negative = team behind)
-- Has_Hammer: Whether the team has hammer advantage (True/False)
-- Team_ELO: Current ELO rating of the team
-- Opponent_ELO: Current ELO rating of the opponent
-- Won_Game: Whether the team ultimately won the game (True/False)
-"""
-
 import pandas as pd
 import numpy as np
 import logging
@@ -25,7 +9,7 @@ from dataclasses import dataclass
 from enum import Enum
 from sklearn.model_selection import train_test_split as sklearn_train_test_split
 
-from simple_curling_elo import CurlingLeagueELO
+from curling_elo_calculator import CurlingLeagueELO
 
 
 class DataQuality(Enum):

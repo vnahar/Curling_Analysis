@@ -1,11 +1,3 @@
-"""
-Complete Deficit Analysis for Curling Games
-==========================================
-
-Analyzes comeback scenarios where teams are behind by 1-10 points.
-Tracks success rates by end number, deficit size, and hammer status.
-"""
-
 import pandas as pd
 import argparse
 from typing import Tuple, Dict, Any

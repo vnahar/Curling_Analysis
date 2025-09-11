@@ -5,9 +5,9 @@ with open('curling_model.pkl', 'rb') as f:
     model = pickle.load(f)
 
 new_scenario = pd.DataFrame([{
-    'End_Number': 4,
-    'Score_Difference': -2,
-    'Has_Hammer': 0,  
+    'End_Number': 8,
+    'Score_Difference': -1,
+    'Has_Hammer': 1,  
     'Team_ELO': 1550,
     'Opponent_ELO': 1600,
     'ELO_Difference': -50
