@@ -3,7 +3,8 @@
     "allow": [
       "Bash(pip install:*)",
       "WebSearch",
-      "Bash(python:*)"
+      "Bash(python:*)",
+      "Bash(npm uninstall:*)"
     ],
     "deny": [],
     "ask": []
