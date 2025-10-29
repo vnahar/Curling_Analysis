@@ -1,0 +1,18 @@
+{
+  "model_type": "PoissonRegressor",
+  "intercept": -0.2834963895968413,
+  "coefficients": {
+    "Has_Hammer": -0.15123982515308929,
+    "Score_Difference": 0.027528990036676408,
+    "End_Number": 0.07255870843145848,
+    "ELO_Difference": 0.11522737369767017
+  },
+  "features": [
+    "Has_Hammer",
+    "Score_Difference",
+    "End_Number",
+    "ELO_Difference"
+  ],
+  "elo_scaling_factor": 100.0,
+  "metadata": {}
+}

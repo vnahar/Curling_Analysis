@@ -5,7 +5,15 @@
       "WebSearch",
       "Bash(python:*)",
       "Bash(npm uninstall:*)",
-      "Bash(chmod:*)"
+      "Bash(chmod:*)",
+      "Bash(find:*)",
+      "Bash(python3:*)",
+      "Bash(source:*)",
+      "Bash(timeout 300 python iterative_scenario_training.py)",
+      "Bash(tee:*)",
+      "Bash(./predict.py:*)",
+      "Bash(conda info:*)",
+      "Bash(/Users/vedantnahar/opt/anaconda3/bin/python:*)"
     ],
     "deny": [],
     "ask": []
